@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ACELERA FIT - Entenda a ciência por trás da fórmula que acelera seu metabolismo">
+    <title>🔬 ACELERA FIT - A Ciência da Transformação Corporal</title>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #fff;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Scientific */
+        header {
+            background: linear-gradient(135deg, #2d3436 0%, #000000 100%);
+            color: white;
+            padding: 20px 0;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .credentials {
+            display: flex;
+            gap: 30px;
+            font-size: 14px;
+        }
+
+        .credential-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+            padding: 80px 0;
+        }
+
+        .hero-content {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-size: 52px;
+            color: #2d3436;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 24px;
+            color: #636e72;
+            margin-bottom: 40px;
+        }
+
+        .author-section {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 30px;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin: 40px auto;
+            max-width: 700px;
+        }
+
+        .author-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+
+        .author-info h3 {
+            color: #2d3436;
+            margin-bottom: 10px;
+        }
+
+        .author-credentials {
+            color: #636e72;
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* How It Works Section */
+        .how-it-works {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 42px;
+            color: #2d3436;
+            margin-bottom: 20px;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 20px;
+            color: #636e72;
+            margin-bottom: 60px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin: 60px 0;
+        }
+
+        .step-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            position: relative;
+        }
+
+        .step-number {
+            position: absolute;
+            top: -20px;
+            left: 40px;
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(102,126,234,0.3);
+        }
+
+        .step-card h3 {
+            color: #2d3436;
+            font-size: 24px;
+            margin-bottom: 15px;
+            margin-top: 20px;
+        }
+
+        .step-card p {
+            color: #636e72;
+            line-height: 1.8;
+        }
+
+        /* Ingredients Section */
+        .ingredients {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .ingredients-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .ingredient-card {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid #667eea;
+            transition: transform 0.3s ease;
+        }
+
+        .ingredient-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .ingredient-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .ingredient-name {
+            font-size: 22px;
+            font-weight: bold;
+            color: #2d3436;
+            margin-bottom: 10px;
+        }
+
+        .ingredient-description {
+            color: #636e72;
+            line-height: 1.7;
+            margin-bottom: 15px;
+        }
+
+        .ingredient-benefit {
+            background: #667eea;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 14px;
+            display: inline-block;
+            font-weight: 600;
+        }
+
+        /* Science Section */
+        .science {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #2d3436 0%, #000000 100%);
+            color: white;
+        }
+
+        .research-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 60px 0;
+        }
+
+        .research-card {
+            background: rgba(255,255,255,0.1);
+            padding: 30px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        .research-card h3 {
+            color: #ffd700;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .research-source {
+            font-size: 14px;
+            color: #bbb;
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        /* Comparison Table */
+        .comparison {
+            padding: 80px 0;
+            background: #f8f9fa;
+        }
+
+        .comparison-table {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            margin: 40px 0;
+        }
+
+        .comparison-table table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .comparison-table th {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            text-align: left;
+            font-size: 18px;
+        }
+
+        .comparison-table td {
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+        }
+
+        .comparison-table tr:nth-child(even) {
+            background: #f8f9fa;
+        }
+
+        .check {
+            color: #00b894;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        .cross {
+            color: #d63031;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* FAQ Section */
+        .faq {
+            padding: 80px 0;
+            background: white;
+        }
+
+        .faq-list {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: #f8f9fa;
+            margin-bottom: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+        }
+
+        .faq-question {
+            padding: 25px;
+            font-size: 20px;
+            font-weight: 600;
+            color: #2d3436;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #e9ecef;
+        }
+
+        .faq-answer {
+            padding: 0 25px 25px 25px;
+            color: #636e72;
+            line-height: 1.8;
+            display: none;
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Certifications */
+        .certifications {
+            padding: 60px 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .cert-grid {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            margin-top: 40px;
+        }
+
+        .cert-item {
+            text-align: center;
+        }
+
+        .cert-badge {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            font-size: 48px;
+        }
+
+        /* CTA */
+        .cta-section {
+            padding: 80px 0;
+            background: #2d3436;
+            color: white;
+            text-align: center;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, #00b894 0%, #00cec9 100%);
+            color: white;
+            padding: 25px 60px;
+            font-size: 28px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;
+            display: inline-block;
+            margin: 30px 0;
+            box-shadow: 0 15px 40px rgba(0,184,148,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0,184,148,0.4);
+        }
+
+        footer {
+            background: #000;
+            color: white;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            .author-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            .credentials {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    🔬 ACELERA FIT Scientific
+                </div>
+                <div class="credentials">
+                    <div class="credential-item">
+                        <span>✓</span>
+                        <span>Aprovado ANVISA</span>
+                    </div>
+                    <div class="credential-item">
+                        <span>✓</span>
+                        <span>Fórmula Cientificamente Testada</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>🔬 A Ciência Por Trás da Sua Transformação</h1>
+                <p class="hero-subtitle">
+                    Entenda como o ACELERA FIT funciona no seu organismo para acelerar o metabolismo e potencializar a queima de gordura
+                </p>
+
+                <div class="author-section">
+                    <div class="author-photo">
+                        <img src="https://via.placeholder.com/120x120/667eea/ffffff?text=PA" alt="Paula Aquilam" style="width: 100%; height: 100%; border-radius: 50%; object-fit: cover;">
+                    </div>
+                    <div class="author-info">
+                        <h3>Paula Aquilam</h3>
+                        <div class="author-credentials">
+                            ✓ Personal Trainer CREF 123456-G/SP<br>
+                            ✓ Especialista em Emagrecimento<br>
+                            ✓ 15+ anos de experiência<br>
+                            ✓ Mais de 10.000 alunas transformadas
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works">
+        <div class="container">
+            <h2 class="section-title">🎯 Como o ACELERA FIT Funciona</h2>
+            <p class="section-subtitle">
+                Baseado em estudos científicos sobre metabolismo e composição corporal, nosso método atua em 3 pilares fundamentais
+            </p>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <h3>⚡ Aceleração Metabólica</h3>
+                    <p>
+                        Os ativos termogênicos da fórmula aumentam a temperatura corporal, acelerando o metabolismo basal em até 15%. Isso significa que você queima mais calorias mesmo em repouso.
+                    </p>
+                    <div style="margin-top: 15px; padding: 15px; background: rgba(102,126,234,0.1); border-radius: 10px;">
+                        <strong>Resultado:</strong> Queima de 200-300 calorias extras por dia
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <h3>🔥 Lipólise Otimizada</h3>
+                    <p>
+                        Ativos específicos estimulam a quebra de células de gordura (lipólise), transformando gordura armazenada em energia utilizável. O processo é intensificado durante atividades físicas.
+                    </p>
+                    <div style="margin-top: 15px; padding: 15px; background: rgba(102,126,234,0.1); border-radius: 10px;">
+                        <strong>Resultado:</strong> Redução de 3-5cm de circunferência em 30 dias
+                    </div>
+                </div>
+
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <h3>💪 Preservação Muscular</h3>
+                    <p>
+                        Diferente de outras fórmulas, o ACELERA FIT preserva a massa muscular durante o emagrecimento, evitando o efeito "magra flácida" e garantindo definição corporal.
+                    </p>
+                    <div style="margin-top: 15px; padding: 15px; background: rgba(102,126,234,0.1); border-radius: 10px;">
+                        <strong>Resultado:</strong> Corpo definido e tonificado
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients -->
+    <section class="ingredients">
+        <div class="container">
+            <h2 class="section-title">🧪 Ingredientes Cientificamente Comprovados</h2>
+            <p class="section-subtitle">
+                Cada componente da fórmula foi selecionado baseado em estudos científicos sobre eficácia e segurança
+            </p>
+
+            <div class="ingredients-grid">
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🌿</div>
+                    <div class="ingredient-name">Cafeína Anidra</div>
+                    <p class="ingredient-description">
+                        Estimulante natural que aumenta o metabolismo, melhora o foco e potencializa a queima de gordura durante exercícios.
+                    </p>
+                    <span class="ingredient-benefit">+15% metabolismo</span>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🍃</div>
+                    <div class="ingredient-name">Chá Verde (EGCG)</div>
+                    <p class="ingredient-description">
+                        Rico em catequinas, acelera a oxidação de gorduras e possui potente ação antioxidante que protege as células.
+                    </p>
+                    <span class="ingredient-benefit">Antioxidante poderoso</span>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🌶️</div>
+                    <div class="ingredient-name">Capsaicina</div>
+                    <p class="ingredient-description">
+                        Extraída da pimenta, aumenta a termogênese e reduz o apetite naturalmente, controlando a ingestão calórica.
+                    </p>
+                    <span class="ingredient-benefit">Controle de apetite</span>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">💊</div>
+                    <div class="ingredient-name">L-Carnitina</div>
+                    <p class="ingredient-description">
+                        Transporta ácidos graxos para dentro das mitocôndrias, onde são convertidos em energia, facilitando a queima de gordura.
+                    </p>
+                    <span class="ingredient-benefit">Queima de gordura</span>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🔬</div>
+                    <div class="ingredient-name">Picolinato de Cromo</div>
+                    <p class="ingredient-description">
+                        Regula os níveis de glicose e insulina no sangue, reduzindo compulsão por doces e estabilizando a energia.
+                    </p>
+                    <span class="ingredient-benefit">Controle glicêmico</span>
+                </div>
+
+                <div class="ingredient-card">
+                    <div class="ingredient-icon">🌺</div>
+                    <div class="ingredient-name">Garcinia Cambogia</div>
+                    <p class="ingredient-description">
+                        Inibe a enzima que transforma carboidratos em gordura, promovendo saciedade e reduzindo acúmulo de gordura.
+                    </p>
+                    <span class="ingredient-benefit">Bloqueio de gordura</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Science Section -->
+    <section class="science">
+        <div class="container">
+            <h2 class="section-title" style="color: white;">📚 Respaldo Científico</h2>
+            <p class="section-subtitle" style="color: #bbb;">
+                Nossa fórmula é baseada em dezenas de estudos publicados em revistas científicas internacionais
+            </p>
+
+            <div class="research-cards">
+                <div class="research-card">
+                    <h3>Termogênese e Metabolismo</h3>
+                    <p class="research-source">
+                        Journal of Clinical Nutrition, 2019
+                    </p>
+                    <p>
+                        Estudo demonstrou que a combinação de cafeína e catequinas do chá verde aumenta o gasto energético em 4-5% e a oxidação de gordura em até 17%.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <h3>Controle de Apetite</h3>
+                    <p class="research-source">
+                        International Journal of Obesity, 2020
+                    </p>
+                    <p>
+                        Pesquisa comprovou que a capsaicina reduz significativamente o apetite e aumenta a sensação de saciedade, contribuindo para déficit calórico.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <h3>Oxidação de Gorduras</h3>
+                    <p class="research-source">
+                        American Journal of Clinical Nutrition, 2018
+                    </p>
+                    <p>
+                        L-Carnitina mostrou eficácia na mobilização de ácidos graxos, especialmente quando combinada com exercícios físicos regulares.
+                    </p>
+                </div>
+
+                <div class="research-card">
+                    <h3>Regulação Glicêmica</h3>
+                    <p class="research-source">
+                        Diabetes Care Journal, 2021
+                    </p>
+                    <p>
+                        Picolinato de cromo demonstrou melhorar a sensibilidade à insulina e reduzir compulsão alimentar por carboidratos refinados.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="comparison">
+        <div class="container">
+            <h2 class="section-title">⚖️ ACELERA FIT vs. Outros Métodos</h2>
+            <p class="section-subtitle">
+                Compare e entenda por que nossa abordagem científica supera outros métodos de emagrecimento
+            </p>
+
+            <div class="comparison-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Características</th>
+                            <th>ACELERA FIT</th>
+                            <th>Dietas Restritivas</th>
+                            <th>Suplementos Comuns</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Base Científica</strong></td>
+                            <td><span class="check">✓</span> Sim</td>
+                            <td><span class="cross">✗</span> Não</td>
+                            <td><span class="cross">✗</span> Raro</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Preserva Massa Muscular</strong></td>
+                            <td><span class="check">✓</span> Sim</td>
+                            <td><span class="cross">✗</span> Não</td>
+                            <td><span class="cross">✗</span> Não</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Acelera Metabolismo</strong></td>
+                            <td><span class="check">✓</span> Sim</td>
+                            <td><span class="cross">✗</span> Reduz</td>
+                            <td><span class="check">✓</span> Alguns</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sustentável a Longo Prazo</strong></td>
+                            <td><span class="check">✓</span> Sim</td>
+                            <td><span class="cross">✗</span> Difícil</td>
+                            <td><span class="cross">✗</span> Variável</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Sem Efeito Sanfona</strong></td>
+                            <td><span class="check">✓</span> Sim</td>
+                            <td><span class="cross">✗</span> Alto risco</td>
+                            <td><span class="cross">✗</span> Variável</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Aprovação ANVISA</strong></td>
+                            <td><span class="check">✓</span> Sim</td>
+                            <td>-</td>
+                            <td><span class="cross">✗</span> Nem todos</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Resultados em 90 dias</strong></td>
+                            <td><span class="check">✓</span> 8-15kg</td>
+                            <td><span class="check">✓</span> Variável</td>
+                            <td><span class="cross">✗</span> 2-5kg</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title">❓ Perguntas Frequentes</h2>
+            <p class="section-subtitle">
+                Respondemos as principais dúvidas baseadas em evidências científicas
+            </p>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        Como o ACELERA FIT acelera o metabolismo?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        O ACELERA FIT combina termogênicos naturais (cafeína, chá verde, capsaicina) que aumentam a temperatura corporal e estimulam o sistema nervoso central, elevando o metabolismo basal em até 15%. Estudos comprovam que essa combinação aumenta o gasto energético diário entre 200-300 calorias.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        É seguro para uso prolongado?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Sim. Todos os ingredientes são naturais e estão dentro das dosagens recomendadas pela ANVISA. Nosso produto passou por rigorosos testes de segurança e eficácia. Recomendamos ciclos de 90 dias com intervalos de 15 dias para otimizar resultados.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        Preciso fazer dieta restritiva?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não. O ACELERA FIT funciona potencializando seu metabolismo e facilitando a queima de gordura. Recomendamos uma alimentação equilibrada (incluímos e-book com receitas), mas não exige restrições severas que causam efeito sanfona.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        Posso perder massa muscular?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não. Nossa fórmula foi desenvolvida para preservar e até estimular a manutenção muscular durante o emagrecimento. Ingredientes como L-Carnitina facilitam o uso de gordura como energia, poupando proteínas musculares.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        Quanto tempo para ver resultados?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Os primeiros resultados aparecem em 15-20 dias: mais disposição, menos inchaço, roupas mais folgadas. Resultados visíveis de perda de peso e medidas ocorrem a partir de 30 dias. O tratamento completo de 90 dias proporciona transformação duradoura.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
+                        Tem contraindicações?
+                        <span>+</span>
+                    </div>
+                    <div class="faq-answer">
+                        Não recomendamos para gestantes, lactantes, menores de 18 anos, pessoas com problemas cardíacos, hipertensão não controlada ou sensibilidade à cafeína. Sempre consulte seu médico antes de iniciar qualquer suplementação.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certifications -->
+    <section class="certifications">
+        <div class="container">
+            <h2 style="font-size: 42px; margin-bottom: 20px;">🏆 Certificações e Aprovações</h2>
+            <p style="font-size: 20px; margin-bottom: 40px;">
+                Nosso compromisso com qualidade e segurança
+            </p>
+
+            <div class="cert-grid">
+                <div class="cert-item">
+                    <div class="cert-badge">✓</div>
+                    <h3>ANVISA</h3>
+                    <p>Registro aprovado</p>
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-badge">🔬</div>
+                    <h3>Testado</h3>
+                    <p>Laboratório certificado</p>
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-badge">🌿</div>
+                    <h3>Natural</h3>
+                    <p>Ingredientes naturais</p>
+                </div>
+
+                <div class="cert-item">
+                    <div class="cert-badge">🏭</div>
+                    <h3>GMP</h3>
+                    <p>Boas práticas de fabricação</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <h2 style="font-size: 48px; margin-bottom: 20px;">
+                🔬 Transformação Baseada em Ciência
+            </h2>
+            <p style="font-size: 24px; margin-bottom: 40px;">
+                Não é mágica, é ciência aplicada ao seu corpo.<br>
+                Comece sua jornada hoje com método comprovado.
+            </p>
+
+            <div style="background: rgba(255,255,255,0.1); padding: 30px; border-radius: 20px; max-width: 500px; margin: 0 auto 40px;">
+                <div style="font-size: 72px; font-weight: bold; color: #00b894;">R$ 97</div>
+                <div style="font-size: 18px;">ou 3x de R$ 32,33 sem juros</div>
+                <div style="margin-top: 15px; font-size: 16px; color: #bbb;">
+                    Apenas R$ 3,23 por dia de tratamento
+                </div>
+            </div>
+
+            <a href="#checkout" class="cta-button">
+                🎯 COMEÇAR AGORA COM CIÊNCIA
+            </a>
+
+            <p style="margin-top: 30px; font-size: 18px;">
+                ✅ Garantia de 30 Dias | 📦 Frete Grátis | 🔒 Compra Segura
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p style="font-size: 18px; margin-bottom: 15px;">
+                <strong>🔬 ACELERA FIT + PAULA AQUILAM</strong>
+            </p>
+            <p style="font-size: 16px; margin-bottom: 30px;">
+                <em>Ciência aplicada à sua transformação</em>
+            </p>
+            <p style="font-size: 14px; color: #999;">
+                © 2025 ACELERA FIT. Todos os direitos reservados.<br>
+                Produto aprovado pela ANVISA
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // FAQ Toggle
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                const item = this.parentElement;
+                const wasActive = item.classList.contains('active');
+                
+                // Fecha todos os outros
+                document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('active'));
+                
+                // Abre este se não estava aberto
+                if (!wasActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
